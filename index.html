@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#111111">
+  <title>Para mi Paticita ♾️</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="infinity">∞</div>
+      <p class="eyebrow">14 · 10 · 2026</p>
+      <h1>Para mi Paticita ❤️</h1>
+      <p class="subtitle">8 meses contigo, y que el 8 sea nuestro pequeño símbolo del infinito.</p>
+      <button class="primary" onclick="document.querySelector('#video').scrollIntoView({behavior:'smooth'})">Abrir nuestra historia</button>
+    </section>
+
+    <section id="video" class="section">
+      <span class="tag">01 · Nuestra historia</span>
+      <h2>Hay cosas que quiero decirte...</h2>
+      <div class="video-card">
+        <video controls playsinline preload="metadata" poster="assets/foto-portada.jpg">
+          <source src="assets/video.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video>
+        <p class="hint">Reemplaza <b>assets/video.mp4</b> por tu video.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <span class="tag">02 · Nuestros momentos</span>
+      <h2>Doce recuerdos, por nuestros ocho meses ♾️</h2>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section class="section selector-section">
+      <span class="tag">03 · Tú eliges</span>
+      <h2>Elige nuestros dos momentos</h2>
+      <p class="lead">Toca exactamente dos fotos. Con ellas podrás crear una imagen vertical para compartir como estado.</p>
+      <div class="selection-counter" id="counter">0 / 2 seleccionadas</div>
+      <div class="gallery" id="selector"></div>
+      <button class="primary" id="makeBtn" disabled>✨ Crear nuestro estado</button>
+      <p class="hint">La imagen se genera en tu teléfono; no se suben las fotos a ningún servidor.</p>
+    </section>
+
+    <section class="section letter">
+      <span class="tag">04 · Para ti</span>
+      <h2>Mi Paticita</h2>
+      <div class="letter-card">
+        <p>Amor, este viaje y tu compañía hicieron que una vez más me diera cuenta de lo especial que eres para mí.</p>
+        <p>Gracias por cada momento, por las risas, por las conversaciones y por todos esos pequeños recuerdos que vamos construyendo juntos.</p>
+        <p>Mi amor por ti crece cada día, y me encanta seguir descubriendo la persona que eres.</p>
+        <p><strong>Te elegiría a ti una y otra vez. ❤️</strong></p>
+        <p class="signature">Con todo mi amor,<br>Eduardo</p>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="infinity small">∞</div>
+      <h2>8 meses contigo.</h2>
+      <p>Y ojalá sean muchísimos capítulos más de nuestra historia.</p>
+      <p class="heart">❤️</p>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <button class="close" id="closeModal">×</button>
+      <canvas id="resultCanvas"></canvas>
+      <p id="resultText">Tu estado está listo.</p>
+      <div class="modal-actions">
+        <button class="primary" id="downloadBtn">Guardar imagen</button>
+        <button class="secondary" id="shareBtn">Compartir</button>
+      </div>
+      <p class="hint">En iPhone/Android, después de guardar puedes subirla a tu Estado de WhatsApp.</p>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
