@@ -40,12 +40,12 @@ makeBtn.onclick=async()=>{
   canvas.width=W; canvas.height=H;
   ctx.fillStyle="#f7eee9";ctx.fillRect(0,0,W,H);
   ctx.fillStyle="#191919";ctx.textAlign="center";
-  ctx.font="72px Georgia";ctx.fillText("8 meses contigo ♾️",W/2,105);
+  ctx.font="72px Georgia";ctx.fillText("8 meses juntos ♾️",W/2,105);
   ctx.font="34px Arial";ctx.fillStyle="#6b625e";ctx.fillText("14 · 10 · 2026",W/2,155);
   drawCover(imgs[0],60,230,W-120,650);
   drawCover(imgs[1],60,920,W-120,650);
-  ctx.fillStyle="#191919";ctx.font="bold 38px Arial";ctx.fillText("Mi lugar favorito siempre será a tu lado. ❤️",W/2,1660);
-  ctx.font="30px Arial";ctx.fillStyle="#777";ctx.fillText("Paticita + Eduardo",W/2,1720);
+  ctx.fillStyle="#191919";ctx.font="bold 38px Arial";ctx.fillText("Mi lugar favorito es a tu lado. ❤️",W/2,1660);
+  ctx.font="30px Arial";ctx.fillStyle="#777";ctx.fillText("Paticita + Jose Eduardo",W/2,1720);
   ctx.font="24px Arial";ctx.fillStyle="#999";ctx.fillText("8 = ∞",W/2,1800);
   modal.classList.add("show"); modal.setAttribute("aria-hidden","false");
 };
